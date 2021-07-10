@@ -3,7 +3,7 @@
 The position overlay tells you information about where you are in the world space, as well as what you're looking at. Each section is labelled for clarity. You can turn the overlay on and off by clicking the helpfully named button
 
 <p align="center">
-<img src="https://github.com/samamstar/PropPack/blob/main/WikiMedia/EditorGuide/CoordOverlayBreakdown.png?raw=true" title="[Fig. 1] A breakdown of the player position overlay">
+<img src="https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/CoordOverlayBreakdown.png?raw=true" title="[Fig. 1] A breakdown of the player position overlay">
 </p>
 
 - Fig. 1.1: This section represents where the player is standing in the world. Pretty self explanatory
@@ -20,4 +20,4 @@ The position overlay tells you information about where you are in the world spac
 
 # Example
 
-![ExampleImg](https://github.com/samamstar/PropPack/blob/main/WikiMedia/EditorGuide/CoordOverlayExample.png?raw=true "An example of the overlay in action")
+![ExampleImg](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/CoordOverlayExample.png?raw=true "An example of the overlay in action")
