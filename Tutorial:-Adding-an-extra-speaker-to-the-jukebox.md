@@ -3,15 +3,15 @@ This tutorial will guide you through spawning an extra speaker for the JukeBox. 
 ## Step 1: Import the speaker mesh
 
 1. Use the position overlay to find the path to the mesh   
-![OverlayExample](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorTutorial/OverlayMeshLookupExample.png?raw=true)
+![OverlayExample](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorTutorial/OverlayMeshLookupExample.png?raw=true)
 2. Use the mesh import tool to import that mesh   
-![ImportExample](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorTutorial/MeshImportExample.png?raw=true)
+![ImportExample](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorTutorial/MeshImportExample.png?raw=true)
 
 ## Step 2: Place the mesh in the map  
 I find these coordinates/rotation work well, but feel free to experiment!  
-![PlacementExample](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorTutorial/PropPlacementExample.png?raw=true)
+![PlacementExample](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorTutorial/PropPlacementExample.png?raw=true)
 
 ## results!  
-![ResultsImage](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorTutorial/PropPlacementResults.png?raw=true)
+![ResultsImage](https://github.com/SamsDRGMods/WikiMedia/blob/main/WikiMedia/SpacerigDecorator/PropPlacementResults.png?raw=true)
 
 👍 
