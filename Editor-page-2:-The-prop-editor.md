@@ -1,7 +1,7 @@
 # Section 2
 The editor menu is used to spawn a "Preview prop" which you can use to judge where you're actually placing a prop. You can then save this prop to the save file.
 
-![Breakdown image](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/EditorBreakdownSpawner.png?raw=true "[Fig. 1] A breakdown of the prop editor section")
+![Breakdown image](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorGuide/EditorBreakdownSpawner.png?raw=true "[Fig. 1] A breakdown of the prop editor section")
 
 - Fig. 1.1: This section lets you pick the XYZ coordinate of the preview prop
 - Fig. 1.2: This section lets you change the rotation of the preview prop
@@ -17,6 +17,6 @@ The editor menu is used to spawn a "Preview prop" which you can use to judge whe
 
 # Example
 Clicking "Update prop preview" with the following parameters:  
-![Example image 01](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/EditorSpawnerExample1.png?raw=true)  
+![Example image 01](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorGuide/EditorSpawnerExample1.png?raw=true)  
 Results in this  
-![Example image 02](https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/EditorSpawnerExample2.png?raw=true)
+![Example image 02](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorGuide/EditorSpawnerExample2.png?raw=true)
