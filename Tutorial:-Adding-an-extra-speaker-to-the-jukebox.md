@@ -12,6 +12,6 @@ I find these coordinates/rotation work well, but feel free to experiment!
 ![PlacementExample](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorTutorial/PropPlacementExample.png?raw=true)
 
 ## results!  
-![ResultsImage](https://github.com/SamsDRGMods/WikiMedia/blob/main/WikiMedia/SpacerigDecorator/PropPlacementResults.png?raw=true)
+![ResultsImage](https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorTutorial/PropPlacementResults.png?raw=true)
 
 👍 
