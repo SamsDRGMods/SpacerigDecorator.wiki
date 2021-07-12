@@ -1,13 +1,13 @@
 # Introduction
 
 <p align="center">
-<img src="https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/EditorOverview.png?raw=true" title="[Fig. 1] The prop editor page as it appears ingame">
+<img src="https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorGuide/EditorOverview.png?raw=true" title="[Fig. 1] The prop editor page as it appears ingame">
 </p>
 
 The prop editor page has many useful tools both for a Modder attempting to make their own prop pack, and a player wanting to customize their spacerig. This page will cover each of the functions currently in the prop editor menu
 
 <p align="center">
-<img src="https://github.com/SamsDRGMods/SpacerigDecorator/blob/main/WikiMedia/EditorGuide/EditorBreakdown.png?raw=true" title="[Fig. 2] A breakdown of each section of the prop editor page">
+<img src="https://github.com/SamsDRGMods/WikiMedia/blob/main/SpacerigDecorator/EditorGuide/EditorBreakdown.png?raw=true" title="[Fig. 2] A breakdown of each section of the prop editor page">
 </p>
 
 ## Sections
